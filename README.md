@@ -13,7 +13,7 @@
 
 ## Our website.
 
-https://lawrun-kernel.blogspot.com/
+https://lawrunkernel.pages.dev/
 
 ## Our official Mail.
 
